@@ -1,0 +1,25 @@
+.button {
+    padding: 0.5rem 0.9rem;
+    border: none;
+    border-radius: var(--radius);
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.button--primary { background: var(--color-primary); }
+.button--secondary { background: var(--color-secondary); }
+.button--danger { background: var(--color-danger); }
+
+.button:hover:not(:disabled) { opacity: 0.9; }
+
+.button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.button:focus-visible {
+    outline: 2px solid var(--color-text);
+    outline-offset: 2px;
+}
