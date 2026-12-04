@@ -1,31 +1,18 @@
-import type { ReactNode } from "react";
-import "./Button.css";
+// src/components/atoms/Button.tsx
+import type { ReactNode } from 'react'
+import './Button.css'
 
 type ButtonProps = {
-    children: ReactNode;
-    onClick?: () => void;
-    type?: "button" | "submit";
-    variant?: "primary" | "secondary" | "danger";
-    disabled?: boolean;
-};
+    children: ReactNode
+    onClick?: () => void
+    type?: 'button' | 'submit'
+    variant?: 'primary' | 'secondary' | 'danger'
+    }
 
-function Button ({
-    children,
-    onClick,
-    type = "button",
-    variant = "primary",
-    disabled = false,
-}: ButtonProps) {
+    export default function Button({ children, onClick, type = 'button', variant = 'primary' }: ButtonProps) {
     return (
-        <button
-            type={type}
-            className={`button button--${variant}`}
-            onClick={onClick}
-            disabled = {disabled}
-        >
+        <button type={type} className={`btn btn--${variant}`} onClick={onClick}>
             {children}
         </button>
-    );
+    )
 }
-
-export default Button;
